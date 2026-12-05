@@ -1,0 +1,7 @@
+# Flutter machine-specific settings
+local.properties
+
+# Android build output
+.gradle/
+build/
+app/build/
